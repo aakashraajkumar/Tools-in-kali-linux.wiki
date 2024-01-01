@@ -27,4 +27,10 @@ We got info on:
 
 The same information can be retrieved by using ip-address with nmap.   **for eg: nmap 10.129.222.41**
 
+Using **nmap** we can scan a specific port or the particular range of ports.
+
+for eg: nmap -p445 -sV ip-address --> this gives the specific info on port number 445.
+for eg: nmap -p- -sV ip-address   --> This gives the info on all the port numbers which was open and provides some service.
+
+
 
