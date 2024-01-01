@@ -29,9 +29,9 @@ The same information can be retrieved by using ip-address with nmap.   **for eg:
 
 Using **nmap** we can scan a specific port or the particular range of ports.
 
-**for eg: nmap -p445 -sV ip-address** --> this gives the specific info on port number 445.
+* **for eg: $nmap -p445 -sV ip-address** --> this gives the specific info on port number 445.
 
-**for eg: nmap -p- -sV ip-address**   --> This gives the info on all the port numbers which was open and provides some service.
+* **for eg: $nmap -p- -sV ip-address**   --> This gives the info on all the port numbers which was open and provides some service.
 
 ![nmap2](https://github.com/aakashraajkumar/Tools-in-kali-linux/assets/73184652/edc60f58-f2e4-4c92-8645-953d76ff1e9b)
 
@@ -39,6 +39,7 @@ Using **nmap** we can scan a specific port or the particular range of ports.
 
 ### 2.Maltego
 
-Maltego is also a information gathering tool like nmap.
+Maltego is also a information gathering tool like nmap.They are used to gather security related information of the system.
+It is useful for penetration testing.
 
 
