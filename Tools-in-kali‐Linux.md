@@ -9,6 +9,22 @@ As the name suggests, tools under this category are used to collect and extract 
 Nmap is a command -Linux tool for network exploration and security auditing. They are mostly used by security and network professionals to analyze the vulnerabilities.
 
 It is used for the following purposes:
+* Real time information of a network
+* Detailed information of all the IPs activated on your network
+ Number of ports open in a network
+* Provide the list of live hosts
+* Port, OS and Host scanning
 
+**Scanning the system with hostname.**
+here we have used google.com as hostname. 
+We got info on:
+ * Port numbers.
+ *  Protocol it uses.
+ *  State of port.
+ *  Service provided.
+
+![nmap](https://github.com/aakashraajkumar/Tools-in-kali-linux/assets/73184652/f6ff8d96-dd5e-41a5-a5e3-4c4c278ba7f4)
+
+The same information can be retrieved by using ip-address with nmap.   **for eg: nmap 10.129.222.41**
 
 
