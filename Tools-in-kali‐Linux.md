@@ -59,7 +59,38 @@ click on **"Run machine"** to start.
 
 ![maltego target](https://github.com/aakashraajkumar/Tools-in-kali-linux/assets/73184652/9509687d-603a-4998-ba27-0bd2013f6b93)
 
-After selecting **"company stalker CE"** enter the target domain in the interface to get the visual result.
+After selecting **"company stalker CE"** enter the target domain in the interface to get the visual result as shown below.
+
+![maltego final](https://github.com/aakashraajkumar/Tools-in-kali-linux/assets/73184652/73aa0e37-cbf2-40b8-9a3a-a7c460f27f5b)
+
+We can also run this manually if we want.
+
+### 3.Legion
+
+It is also a information gathering tool. It is semi-automated tool and they are more efficient for penetration testing.
+
+**Features:**
+* GUI panels ease the pentesters to quickly find vulnerabilities and exploits them.
+* It provides Auto-recon and scanning option with Nmap,SMBs,Gobuster,Hydra and so on.
+* It also comes with Automation CVE(common vulnerability exposures) and CPE (common platform enumerations).
+
+Once we start legion from terminal we get the below GUI.
+
+![legion](https://github.com/aakashraajkumar/Tools-in-kali-linux/assets/73184652/3e3ab3e6-27c6-401f-8a13-981cee3ac974)
+
+We have option top add host by single ip-address,multiple ip-address with semicolon at end and the range od ip's that needed to be scoped.
+
+![legion mode sel](https://github.com/aakashraajkumar/Tools-in-kali-linux/assets/73184652/6f0239dd-5308-4c64-8a96-4672fb5a6ef0)
+
+Then we get the mode selection option..where we can select easy or hard mode.
+
+**Easy mode** ---> gives the nmap scan like staged scanning and host discovery.
+
+**Hard mode** ---> gives the nmap scanning like custom port scanning,OS scanning,Custom host discovery and so on.
+
+
+
+
 
 
 
