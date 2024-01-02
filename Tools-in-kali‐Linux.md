@@ -39,7 +39,28 @@ Using **nmap** we can scan a specific port or the particular range of ports.
 
 ### 2.Maltego
 
-Maltego is also a information gathering tool like nmap.They are used to gather security related information of the system.
-It is useful for penetration testing.
+Maltego is also a information gathering tool just like nmap.They are used to gather security related information of the system.
+
+It is mostly useful for penetration testing. 
+
+it is 80% faster than anyother traditional method of information gathering.
+
+Unlike other tools..maltego lets  the users to visualize connections within the complex data sets.
+
+We need to register ourself to use the community edition of the maltego.After logging in to the CE type of maltego we can get to the interface below.
+
+![maltego](https://github.com/aakashraajkumar/Tools-in-kali-linux/assets/73184652/983ee772-8c2a-4a4d-b7a0-db7b0cad8945)
+
+click on **"machines"** 
+
+![maltego 1](https://github.com/aakashraajkumar/Tools-in-kali-linux/assets/73184652/c82bf41e-182e-4ac6-b068-87f6e081a9ca)
+
+click on **"Run machine"** to start.
+
+![maltego target](https://github.com/aakashraajkumar/Tools-in-kali-linux/assets/73184652/9509687d-603a-4998-ba27-0bd2013f6b93)
+
+After selecting **"company stalker CE"** enter the target domain in the interface to get the visual result.
+
+
 
 
