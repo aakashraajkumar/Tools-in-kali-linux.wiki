@@ -88,6 +88,19 @@ Then we get the mode selection option..where we can select easy or hard mode.
 
 **Hard mode** ---> gives the nmap scanning like custom port scanning,OS scanning,Custom host discovery and so on.
 
+It will give the result which is similar to nmap scanning in the terminal.
+
+
+## Vulnerability analysis
+
+## 1.Nikto
+
+It is an open-source web server scanner.
+
+It can scan on any web server like apache,nginx etc..
+
+
+
 
 
 
