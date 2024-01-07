@@ -109,7 +109,53 @@ $ nikto -h www.google.com
 
 The network analysis tool like **Maltego** and **nmap** can also be used for vulnerability analysis.
 
-### 
+## WEB APPLICATION ANALYSIS
+
+### 1.burpsuite
+
+Burp or Burp Suite is a set of tools used for penetration testing of web applications.
+BurpSuite aims to be an all in one set of tools and its capabilities can be enhanced by installing add-ons that are called BApps.
+
+# Tools offered by burpsuite.
+1.spider
+2.proxy
+3.intruder
+4.repeater
+5.sequencer
+6.decoder
+7.extender
+8.scanner
+
+![burp](https://github.com/aakashraajkumar/Tools-in-kali-linux/assets/73184652/3c5b91f6-7bad-4aa1-a3d6-4611f8e0865f)
+
+### 2.Sqlmap
+
+This tool used to analyzing and exploiting the web application vulnerability like sql injections.
+
+Here the first step is to identify the target. Then next step is to finding the vulnerable parameters.
+
+We can scan for vulnerabilities with a command---> $ sqlmap -u http://example.com/index.php?id=1
+
+![sqlmap](https://github.com/aakashraajkumar/Tools-in-kali-linux/assets/73184652/1046e2f3-a2bd-4892-ab5c-f3471f6ab538)
+
+## DATABASE MANAGEMENT
+
+The tool sqlmap used for web application analysis can be used for the database management too.
+
+## PASSWORD ATTACKS
+
+### HYDRA
+
+This tool is to crack the password by brute-force with some predefined passwords.
+
+Here we need to mention the text url and the file which have various passwords to be tried.
+
+$ hydra -l <username> -P passlist.txt {target-website url} htttp-post-form "/login:username=^USER^&password=^PASS^F:incorrect" -V
+
+## EXPLOITATION TOOLS
+
+For exploiting a vulnerability we can use the tool which was used for web application vulnerability analysis and Database management.i.e **sqlmap**
+
 
 
 
