@@ -97,8 +97,19 @@ It will give the result which is similar to nmap scanning in the terminal.
 
 It is an open-source web server scanner.
 
-It can scan on any web server like apache,nginx etc..
+It can scan on any web server like Apache,nginx etc..
 
+It checks for the server configuration, HTTP server options, identify the installed web server and softwares.
+
+we can scan eighter using Ip-address or by the host/domain name.
+
+$ nikto -h www.google.com
+
+![nikto](https://github.com/aakashraajkumar/Tools-in-kali-linux/assets/73184652/c6c4d847-6291-492a-b8d8-d00d046727d8)
+
+The network analysis tool like **Maltego** and **nmap** can also be used for vulnerability analysis.
+
+### 
 
 
 
